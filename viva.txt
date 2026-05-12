@@ -1,0 +1,6 @@
+Differences Between Type Aliases and Interfaces Type
+
+In TypeScript, both type aliases and interfaces are used to define custom types, but they have distinct differences and use cases.
+
+Type Aliases: Allow the definition of types with a custom name, applicable to primitives, unions, tuples, and more complex types.Supports union types
+Interfaces: Primarily used for defining object types and specifying property names and their types. They can be extended or merged.Doesnt directly support union.
